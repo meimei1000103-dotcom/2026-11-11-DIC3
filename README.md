@@ -1,74 +1,157 @@
 # Erlin AI Water Management Assistant
 
-## A Domain AI Agent for DMA Inspection Prioritization
+### A Domain AI Agent for DMA Inspection Prioritization
+
+二林 AI 水務助理：基於 A2Z 架構與五方法評分之 DMA 漏水查核 AI Agent
+
+![Project](https://img.shields.io/badge/Project-DIC4-blue)
+![AI](https://img.shields.io/badge/AI-Domain%20Agent-green)
+![Paper](https://img.shields.io/badge/Paper-MDPI%20Style-orange)
+![Status](https://img.shields.io/badge/Status-Research%20Proposal-purple)
 
 **Author:** Mei-Chun Chen
 
 **Affiliation:** Artificial Intelligence and Data Science, National Chung Hsing University, Taichung, Taiwan
 
-## 1. Research Paper
+---
 
-[Read the Full Research Paper - MDPI Style (5 Pages)](./Erlin_AI_Water_Management_Assistant__A_Domain_AI_Agent_for_DMA_Inspection_Prioritization__1_%20%281%29.pdf)
+## 01. Research Overview
 
-## 2. Abstract
+This research proposes a domain-specific AI Agent for water management and DMA inspection prioritization at the Erlin Operations Office of Taiwan Water Corporation.
 
-Water utility management requires transforming monitoring data into actionable inspection decisions. This research focuses on five District Metered Areas (DMAs) managed by the Erlin Operations Office of Taiwan Water Corporation.
+The proposed system integrates statistical analysis, domain knowledge, AI planning, and human feedback to provide explainable and traceable inspection recommendations.
 
-The proposed system integrates a Chinese-language AI Agent, statistical analysis tools, and domain-specific water management rules to provide explainable and traceable inspection recommendations.
+---
 
-Each DMA is evaluated using its preceding 28-day minimum night flow baseline, robust z-scores, and five statistical scoring methods.
+## 02. Research Infographic
 
-Evaluation is planned using 1,210 daily records, synthetic anomaly injection, ablation studies, 30 question-answering tests, usability testing, and field inspection feedback.
+![Erlin AI Water Management Assistant](./Erlin_AI_Infographic.webp)
 
-## 3. Research Objectives
+[View Full-Size Infographic](./Erlin_AI_Infographic.webp)
+
+---
+
+## 03. Research Paper
+
+**Research Proposal — MDPI Style (5 Pages)**
+
+[Read the Full Research Paper (PDF)](./Erlin_AI_Water_Management_Assistant__A_Domain_AI_Agent_for_DMA_Inspection_Prioritization__1_%20%281%29.pdf)
+
+---
+
+## 04. Research Documents
+
+| No. | Document | Link |
+|---|---|---|
+| 01 | Research Abstract (A–F) | [View PDF](./Erlin_AI_Abstract.pdf) |
+| 02 | Deep Research | [View PDF](./Erlin_AI_Deep_Research.pdf) |
+| 03 | A2Z Research Outline | [View PDF](./A2Z_Outline.pdf) |
+| 04 | Research Infographic | [View Image](./Erlin_AI_Infographic.webp) |
+
+---
+
+## 05. Research Objectives
 
 - Develop a domain-specific AI Agent.
 - Establish explainable DMA inspection priorities.
-- Integrate statistical methods and domain knowledge.
-- Support human decision-making and field inspection.
+- Integrate statistical analysis and water management knowledge.
+- Improve the efficiency of inspection planning.
+- Support human decision-making and field inspection feedback.
 
-## 4. Research Methodology
+---
+
+## 06. Research Methodology
+
+### Statistical Analysis
 
 - 28-day historical baseline
 - Minimum Night Flow (MNF)
-- Robust Z-score and MAD
-- Five-method statistical scoring
-- EWMA and CUSUM
-- Domain-specific water management rules
+- Robust Z-score
+- Median Absolute Deviation (MAD)
 
-## 5. System Architecture
+### Five Scoring Methods
 
-```mermaid
-flowchart TD
-    A[User Query] --> B[AI Agent Planner]
-    B --> C[Data Retrieval]
-    C --> D[Statistical Analysis]
-    D --> E[Domain Knowledge and Rules]
-    E --> F[Inspection Priority Ranking]
-    F --> G[Human Review]
-    G --> H[Field Inspection Feedback]
-```
+| Method | Description |
+|---|---|
+| Weighted Scoring | Multi-indicator integration |
+| MAD | Robust deviation analysis |
+| Relative Increase | Comparison with historical baseline |
+| EWMA | Exponentially Weighted Moving Average |
+| CUSUM | Cumulative Sum Control Chart |
 
-## 6. Expected Contributions
+### AI Agent Architecture
 
-- Explainable inspection recommendations.
-- Integration of AI Agents and statistical analysis.
-- Traceable decision-making.
-- Reproducible evaluation and continuous improvement.
+1. User Scenario
+2. Input Processing
+3. Planner Agent
+4. Data Retrieval
+5. Analytics Engine
+6. Domain Knowledge
+7. Recommendation
+8. Output and User Interface
 
-## 7. Development Tools
+---
 
-- Overleaf
-- LaTeX
-- GitHub
+## 07. Deep Research
 
-## 8. Keywords
+The research framework includes:
 
-AI Agent, Water Management, DMA, Minimum Night Flow, Robust Statistics, Inspection Prioritization.
+- Five Core Mindsets
+- Three Professional Controversies
+- Ten Deep Research Questions
+- A–F Abstract Framework
+- A2Z Research Methodology
+- OpenSpec and Spec-Driven Development
 
-## 9. Project Status
+---
 
-Research Proposal - November 2026
+## 08. Experimental Design
 
-The proposed methodology remains to be validated through experiments and field inspection feedback.
+The proposed evaluation includes:
 
+- 1,210 daily records
+- Five District Metered Areas (DMAs)
+- Synthetic anomaly injection
+- Ablation studies
+- 30 question-answering test cases
+- Usability testing
+- Field inspection feedback
+
+The proposed experiments and operational effectiveness remain to be validated.
+
+---
+
+## 09. Expected Contributions
+
+- Explainable inspection prioritization
+- Traceable statistical evidence
+- Integration of AI Agents and domain knowledge
+- Reproducible analytical workflows
+- Human-in-the-loop decision support
+
+**Important:** An anomaly score is not equivalent to a leakage probability or confirmed leakage diagnosis.
+
+---
+
+## 10. Reference Materials
+
+- A2Z Research Framework
+- DietSense Reference Project
+- Course Project Requirements
+- OpenSpec Development Methodology
+
+---
+
+## Project Information
+
+**Course Project:** DIC4 — Project Proposal Refactor using OpenSpec
+
+**University:** National Chung Hsing University
+
+**Research Field:** Artificial Intelligence, Domain AI Agents, Data Analytics, and Smart Water Management
+
+**Year:** 2026
+
+---
+
+*Research proposal under development. Experimental results and operational effectiveness remain to be validated.*
